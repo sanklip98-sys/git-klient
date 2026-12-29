@@ -1,0 +1,6 @@
+# Publiczne repozytorium zawiera wyłącznie poniższe pliki tekstowe.
+# Instalator i suma kontrolna są załącznikami wydania GitHub, nie commitami.
+*
+!.gitignore
+!README.md
+!latest.json
